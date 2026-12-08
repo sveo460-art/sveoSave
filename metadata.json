@@ -1,0 +1,6 @@
+{
+  "name": "sveoSAVE — Юзербот-архиватор Telegram",
+  "description": "Веб-панель управления и Node.js юзербот с локальной базой SQLite (хранение 14 дней) для отслеживания удалённых и изменённых сообщений в Telegram и отправки уведомлений в бота.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
